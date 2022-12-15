@@ -43,6 +43,10 @@ Build image
 $ bitbake nao-image
 ```
 
+Build SDK
+```
+$ bitbake -c populate_sdk nao-image
+```
 
 ## Some extra steps if we are using the `https://github.com/HULKs/*/` repos instead of `https://github.com/IntelligentRoboticsLab/*/` (This shouldn't be needed!)
 
