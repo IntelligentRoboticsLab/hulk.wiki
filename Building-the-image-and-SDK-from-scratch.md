@@ -44,7 +44,7 @@ $ bitbake nao-image
 ```
 
 
-## Some extra steps if we are using the `https://github.com/HULKs/*/` repos instead of `https://github.com/DNT ??/*/` (This shouldn't be needed!)
+## Some extra steps if we are using the `https://github.com/HULKs/*/` repos instead of `https://github.com/IntelligentRoboticsLab/*/` (This shouldn't be needed!)
 
 ### FOR BUILDING IMAGE & SDK DIRECTLY FROM HULKS REPO: ALL DNT CHANGES  
 *hulks-dnt/meta-hulks/recipes-hulks/network-config/network-config/configure_network:* Change all IPs to correct team number from 24 to 8 (ex. 10.1.24.x to 10.1.8.x)
