@@ -24,7 +24,7 @@ Once your feature is implemented and tested, you'll want to open a pull request 
 ### PR Title conventions
 When opening a new PR it will ask you for a title of the PR, this title should be using the following format:
 ```
-[TICKET NUMBER] [SHORT DESCRIPTION OF CHANGES
+[TICKET NUMBER] [SHORT DESCRIPTION OF CHANGES]
 ```
 
 Examples:
