@@ -19,7 +19,7 @@ Example:
 - `mverstappen/BAL-21` (Max Verstappen)
 
 ## Pull requests
-Once your feature is implemented and tested, you'll want to open a pull request (PR) to merge your new code into the main branch. This pull request will then undergo a code review and changes can be requested, which you'll then implement on your branch. Once it's approved the PR will be merged 🚀!
+Once your feature is implemented and tested, you'll want to open a pull request (PR) to merge your new code into the main branch. This pull request will then undergo a code review and changes can be requested, which you'll then implement on your branch. Once it's approved the PR will be merged 🚀
 
 ### PR Title conventions
 When opening a new PR it will ask you for a title of the PR, this title should be using the following format:
