@@ -38,6 +38,6 @@ COM-69 Fix a bug that would prevent free speech
 BAL-21 Optimise ball selection algorithm using previous location data
 ```
 
-## PR Description requirements
+### PR Description requirements
 For the description of the PR there will usually be a template automatically applied when creating the PR. This template will contain the specific requirements for the project you're working on. 
 The PR description should explain what change is being made and any other information relevant to the PR.
