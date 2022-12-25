@@ -1,9 +1,21 @@
 In order to make full use of the framework code, you need the NAO robot to be flashed with a custom image that is optimized for running the framework and your computer to be equipped with the correct SDK. The robot might run hardware that is different to that of your computer, therefore we need a Software Development Kit (SDK) that helps us compile the code for the specific computer architecture and OS the NAO is using.
 
-These are the instructions for building your own image and SDK. If you are not compiling these from scratch and only want to install them, you can take a look at the [installation instructions](#Installation).
+Luckily, as a new member you should not have to think about these. 
+* On the whiteboard you can see which robot is using which image, so you can just pick one with DNT-HULKs already installed
+* The `pepsi` tool automagically installs the SDK if it cannot find on your computer
+
+There are some reasons you might want to check this page out though!
+* There might be no robots with DNT-HULKs installed
+  * In this case, get the image (`nao-image-[...].ext3.gz.opn`) from the shared DNT Google Drive (TODO: [dnt.nl/image/latest](#)) and skip to the [installation instructions](#Installation)
+* You want to manually install the SDK
+  * In this case, get the SDK (`[...]-toolchain-[...].sh`) from the shared DNT Google Drive (TODO: [dnt.nl/sdk/latest](#)) and skip to the [installation instructions](#Installation)
+* You might want to make changes to the OS/SDK
+  * Be sure to read the note in the [next section](#Setting-up-the-build)
+* You come from a future where the Delta Works failed us, a major flood corrupted all our data, and you now need to recompile everything
+  * I'm sorry for your loss.
 
 ## Setting up the build
-_Note: If you are not sure if you need to build these yourself, the answer is probably **no**. The building might take many hours and will take up about 200GB of space on your computer. If you **are** sure, we have a dedicated build server in the Robolab (`ws1`) where this is done, that will probably have a cached build to speed things up significantly. This might be because you need to make changes to the OS or SDK (for example, a new dependency), in this case you should ask someone working on the framework to help you._
+_Note: If you are still not sure if you need to build these yourself, the answer is probably **no**. The building might take many hours and will take up about 200GB of space on your computer. If you **are** sure, we have a dedicated build server in the Robolab (`ws1`) where this is done, that will probably have a cached build to speed things up significantly. This might be because you need to make changes to the OS or SDK (for example, a new dependency), in this case you should ask someone working on the framework to help you._
 
 Make a folder `dnt-hulks/`
 ```sh
@@ -53,7 +65,7 @@ Build the SDK (this can take a couple hours):
 ```sh
 $ bitbake -c populate_sdk nao-image
 ```
-After completion, the image should now be located in `dnt-hulks/build/tmp/deploy/sdk/[...]-toolchain-[...].sh`.
+After completion, the SDK should now be located in `dnt-hulks/build/tmp/deploy/sdk/[...]-toolchain-[...].sh`.
 
 The initial builds can take a while, but because everything is being cached, any follow-up builds should take up considerably less time.
 
