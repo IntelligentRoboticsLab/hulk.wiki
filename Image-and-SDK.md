@@ -7,7 +7,7 @@ Luckily, as a new member you should not have to think about these.
 There are some reasons you might want to check this page out though!
 * There might be no robots with DNT-HULKs installed
   * In this case, get the image (`nao-image-[...].ext3.gz.opn`) from the shared DNT Google Drive (TODO: [dnt.nl/image/latest](#)) and skip to the [installation instructions](#Installation)
-* You want to manually install the SDK
+* You might want to manually install the SDK
   * In this case, get the SDK (`[...]-toolchain-[...].sh`) from the shared DNT Google Drive (TODO: [dnt.nl/sdk/latest](#)) and skip to the [installation instructions](#Installation)
 * You might want to make changes to the OS/SDK
   * Be sure to read the note in the [next section](#Setting-up-the-build)
@@ -115,7 +115,7 @@ This information might get out of date as HULKs makes changes their framework, t
 
 There are some extra steps if you are adapting the code from the `https://github.com/HULKs/*/` repos instead of the `https://github.com/IntelligentRoboticsLab/*/` repos, in order to make everything compatible with our team. In particular, the team number needs to be changed (we are number 8) and the correct hardware IDs need to be filled in.
 
-### [meta-hulks](https://github.com/HULKs/meta-hulks/):
+### [meta-hulks](https://github.com/HULKs/meta-hulks/)
 *dnt-hulks/meta-hulks/recipes-hulks/network-config/network-config/configure_network:* Change all IPs to correct team number from 24 to 8 (ex. 10.1.24.x to 10.1.8.x)
 
 *dnt-hulks/meta-hulks/recipes-hulks/network-config/network-config/id_map.json:* Change all hardware IDs and names to match with our robots and robot numbers (current IDs can be found [here](https://github.com/IntelligentRoboticsLab/DNT2013/wiki/Nao-administration)). Make sure to have the robot number start from the 8th character in the name (ex. `dntnao#22` for robot 22).
@@ -124,7 +124,7 @@ There are some extra steps if you are adapting the code from the `https://github
 
 *dnt-hulks/meta-hulks/conf/distro/HULKs-OS.conf:* Optionally change the image/sdk version and distro name. If the `DISTRO` variable is changed this must be reflected by changing the file name from `HULKs-OS.conf` to `<new distro name>.conf` and changing the distro name in `meta-hulks/kas-project.yml`.
 
-### [hulk](https://github.com/HULKs/hulk/):
+### [hulk](https://github.com/HULKs/hulk/)
 *dnt-hulks/hulk/crates/spl_network/src/lib.rs:* Set `HULKS_TEAM_NUMBER` from 24 to 8.  
 
 *dnt-hulks/hulk/tools/pepsi/src/parsers.rs:* A couple places where we need to change a hardcoded 24 to 8.  
