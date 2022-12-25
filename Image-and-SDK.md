@@ -9,13 +9,13 @@ There are some reasons you might want to check this page out though!
   * In this case, get the image (`nao-image-[...].ext3.gz.opn`) from the shared DNT Google Drive (TODO: [dnt.nl/image/latest](#)) and skip to the [installation instructions](#Installation)
 * You might want to manually install the SDK
   * In this case, get the SDK (`[...]-toolchain-[...].sh`) from the shared DNT Google Drive (TODO: [dnt.nl/sdk/latest](#)) and skip to the [installation instructions](#Installation)
-* You might want to make changes to the OS/SDK
+* You might want to make changes to the OS/SDK (a new dependency for example)
   * Be sure to read the note in the [next section](#Setting-up-the-build)
 * You come from a future where the Delta Works failed us, a major flood corrupted all our data, and you now need to recompile everything
   * I'm sorry for your loss.
 
 ## Setting up the build
-_Note: If you are still not sure if you need to build these yourself, the answer is probably **no**. The building might take many hours and will take up about 200GB of space on your computer. If you **are** sure, we have a dedicated build server in the Robolab (`ws1`) where this is done, that will probably have a cached build to speed things up significantly. This might be because you need to make changes to the OS or SDK (for example, a new dependency), in this case you should ask someone working on the framework to help you._
+_Note: If you are still not sure if you need to build these yourself, the answer is probably **no**. The building might take many hours and will take up about 200GB of space on your computer. If you **are** sure, we have a dedicated build server in the Robolab (`ws1`) where this is done, that will probably have a cached build to speed things up significantly. In this case you should ask someone working on the framework to help you._
 
 Make a folder `dnt-hulks/`
 ```sh
