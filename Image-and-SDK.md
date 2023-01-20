@@ -4,7 +4,7 @@ Luckily, as a new member you should not have to think about these.
 * On the whiteboard you can see which robot is using which image, so you can just pick one with DNT-HULKs already installed
 * The `pepsi` tool automagically installs the SDK if it cannot find on your computer
 
-There are some reasons you might want to check this page out though!
+There are still some reasons you might want to check this page out:
 * There might be no robots with DNT-HULKs installed
   * In this case, get the image (`nao-image-[...].ext3.gz.opn`) from the shared DNT Google Drive (TODO: [dnt.nl/image/latest](#)) and skip to the [installation instructions](#Installation)
 * You might want to manually install the SDK
