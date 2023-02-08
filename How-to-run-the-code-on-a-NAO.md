@@ -17,7 +17,7 @@ After compilation has succeeded, the code needs to be uploaded to the robot. You
 The robot should now be ready for play.
 
 ## WSL fixes
-When bringing this into practice there have been encountered some issues.
+When bringing this into practice there have been found some issues.
 
 ### LD_LIBRARY_PATH
 When having an error about LD_LIBRARY_PATH, you can get past the error using the following command.
