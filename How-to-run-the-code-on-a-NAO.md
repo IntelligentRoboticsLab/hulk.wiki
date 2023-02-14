@@ -46,7 +46,7 @@ Usage of the pregame command is as follows:
 
 * to check the available networks use: ``` ./pepsi network list```
 
-* to check the robot assignments use: ``` ./pepsi playernumber```
+* to check the robot assignments use: ``` ./pepsi playernumber --help```
 
 You see that the assignment is as follows: ```robotnumer:playernumber```. Player numbers start at 1.
 
