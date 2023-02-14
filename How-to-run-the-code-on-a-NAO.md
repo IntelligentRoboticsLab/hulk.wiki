@@ -34,4 +34,44 @@ appendWindowsPath=false
 ```
 https://github.com/microsoft/WSL/issues/5208
 ## Gameplay
-TODO
+To get the robots ready for a game, you use the ```./pepsi pregame``` command. Use the pregame command to set the location, network and player number (assignments) of the robots.
+
+Usage of the pregame command is as follows:
+
+```
+./pepsi pregame [OPTIONS] <LOCATION> <NETWORK> <ASSIGNMENTS>...
+```
+
+* to check the available locations use: ```./pepsi location list```
+
+* to check the available networks use: ``` ./pepsi network list```
+
+* to check the robot assignments use: ``` ./pepsi playernumber```
+
+You see that the assignment is as follows: ```robotnumer:playernumber```. Player numbers start at 1.
+
+So if we want to play a match with Momo, robot number 24, on our lab **field** while connected to **SPL_A** as **player number 4** we would type:
+```
+./pepsi pregame robo_cup_2022_a SPL_A 24w:4
+```
+the 'w' after the robot number is to indicate it's done wireless, when connected with a cable leave out the 'w'
+
+**!!! IMPORTANT THAT YOUR LAPTOP IS ALSO CONNECTED TO SPL_A !!!**
+
+Known errors:
+```
+rsync: --mkpath: unknown option
+rsync error: syntax or usage error (code 1) at main.c(1596) [client=3.1.3]
+Failed to power 10.0.24.22 off
+
+Caused by:
+    rsync command exited with exit status: 1
+Error: Failed to execute pre_game command
+```
+fix:
+```
+sudo apt-add-repository ppa:savoury1/utilities
+sudo apt-get update
+sudo apt-get install rsync
+```
+
